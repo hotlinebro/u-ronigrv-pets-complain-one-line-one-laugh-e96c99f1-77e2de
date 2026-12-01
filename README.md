@@ -9,11 +9,11 @@ the [make.fun bounty "Pets Complain: One Line, One Laugh"](https://make.fun/boun
 
 ## The line
 
-> I knocked one glass off the table and I'm 'destructive' for two years — you drop your phone daily and that's 'an accident'.
+> I've sat on your keyboard for forty minutes and you still haven't promoted me to manager.
 
 ## How it works
 
-`main.py` writes that single line (123 characters, no trailing newline) to
+`main.py` writes that single line (89 characters, no trailing newline) to
 `/output/entry.txt`. Nothing else is produced; there are no dependencies,
 no network calls, and no secrets.
 
@@ -26,11 +26,10 @@ python3 main.py
 Written against the judge brief in `RULES.txt`, in the brief's own order:
 
 1. **A pet's complaint, in the animal's voice** — a cat talking about its human.
-2. **A laugh on the first read** — the joke is the human's double standard:
-   one knocked glass makes the cat "destructive" for two years, while the
-   human drops their phone daily and calls it an accident.
-3. **A particular animal's day** — one specific glass, one specific phone,
-   built from the small grievances of pet life.
+2. **A laugh on the first read** — the joke is the cat treating forty minutes
+   of sitting on the keyboard as unpaid work that deserves a promotion.
+3. **A particular animal's day** — one specific keyboard, one specific
+   forty minutes, built from the small grievances of pet life.
 4. **One tight line** — no setup, no filler.
 5. **A fresh angle** — deliberately not the usual lines about walks, dinner,
    or the vacuum.
