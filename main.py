@@ -40,6 +40,8 @@ def main() -> None:
     round_tripped = raw.decode("utf-8")
     assert round_tripped == text, "entry.txt does not round-trip byte-exact"
     assert 1 <= len(round_tripped) <= 140, "entry out of gate range on re-read"
+    assert not raw.endswith(b"\n"), "entry.txt must not end with a newline"
+    assert round_tripped == round_tripped.strip(), "entry has stray whitespace"
     print(f"wrote {path} ({len(text)} chars, {len(raw)} bytes, self-check ok)")
 
 
